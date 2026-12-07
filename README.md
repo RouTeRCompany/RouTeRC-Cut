@@ -24,7 +24,7 @@ No saques el .exe de su carpeta: necesita los demás archivos que están junto a
 
 ## Qué hace
 
-1. **Clips:** pones el video de la persona arriba y tu reacción abajo, con un difuminado entre los dos. Si tu reacción es más corta, eliges varios **tramos** de tu video (marcas inicio y final), los duplicas, los ordenas y los repites hasta llenar todo el video.
+1. **Clips:** pones el video de la persona arriba y tu reacción abajo, con un difuminado entre los dos. Debajo de la vista previa tienes una **línea de tiempo como la de CapCut**: ves cuánto dura cada video, recortas arrastrando los bordes, divides con S, recortas en la línea blanca con Q y W, y puedes poner tu reacción en varios tramos, duplicarlos y moverlos arrastrando.
 2. **Subtítulos:** salen solos, de 2 a 3 palabras, sincronizados con la voz. Puedes usar el reconocedor de máxima precisión en tu computador (la primera vez descarga 1,1 GB) o Groq por internet (gratis con una clave).
 3. **Exportar:** MP4 vertical 1080×1920 para YouTube Shorts, Facebook, Instagram y TikTok.
 4. **Derechos:** cada video exportado se revisa solo y sale un semáforo con la música detectada y lo que conviene cambiar. Para reconocer canciones, pega tu clave de [AudD](https://audd.io).
